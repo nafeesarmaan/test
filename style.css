@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+.hero {
+    background-color: #0a66c2;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: white;
+    color: #0a66c2;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.about, .skills {
+    padding: 30px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.skills ul {
+    list-style-type: square;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .hero {
+        padding: 40px 15px;
+    }
+}
